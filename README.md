@@ -90,21 +90,14 @@
 - Мониторинг и диагностика инфраструктуры.
 - Отказоустойчивость, резервное копирование и восстановление.
 
-## 📈 Активность на GitHub
+
+## 📊 Статистика GitHub
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Shad0w1616&bg_color=0D1117&color=818CF8&line=38BDF8&point=C084FC&area=true&hide_border=true"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Shad0w1616&show_icons=true&hide_border=true&theme=tokyonight&locale=ru"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shad0w1616&layout=compact&hide_border=true&theme=tokyonight&locale=ru"/>
 
 </div>
 
----
-
-<div align="center">
-
-**Открыт к предложениям о работе в сфере IT.**  
-**Приоритетное направление — DevOps.**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:7C3AED&height=90&section=footer"/>
-
-</div>
