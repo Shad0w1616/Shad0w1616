@@ -21,8 +21,6 @@
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=Shad0w1616&style=flat-square&color=7C3AED&label=PROFILE+VIEWS"/>
-
 </div>
 
 ---
